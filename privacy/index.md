@@ -7,6 +7,8 @@ redirect_from:
 
 Last updated: 30. Nov 2026
 
+*Datenschutzerklärung auf Deutsch: [Datenschutzerklärung](../datenschutz/)*
+
 This privacy policy explains what happens to your data when you use the LittleWins app for iOS and Android ("the App") and the LittleWins web pages, including this one. LittleWins is made by one person, me (details in section 1).
 
 ## The short version
@@ -193,4 +195,4 @@ I update this policy when the App or the law changes, and the date at the top al
 
 Paul Züge, Helenenstr. 5D, 53225 Bonn, Germany, littlewinsapp@gmail.com
 
-Legal notice (Impressum): [Impressum](../impressum/) * [Support](../)
+Legal notice (Impressum): [Impressum](../impressum/) · [Support](../) · [Terms](terms/) · [Archive](archive/)
