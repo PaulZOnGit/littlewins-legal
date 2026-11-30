@@ -12,7 +12,7 @@
 
 Email: littlewinsapp@gmail.com
 
-[Privacy policy](privacy/) · [Terms](terms/) · [Impressum (legal notice)](impressum/) · [Archive](archive/)
+[Privacy policy](privacy/) · [Impressum (legal notice)](impressum/) · [Archive](archive/)
 
 ---
 
@@ -26,6 +26,6 @@ Email: littlewinsapp@gmail.com
 
 Email: littlewinsapp@gmail.com
 
-[Datenschutzerklärung](datenschutz/) · [Nutzungsbedingungen](terms/) · [Impressum](impressum/) · [Archive](archive/)
+[Datenschutzerklärung](datenschutz/) · [Impressum](impressum/) · [Archive](archive/)
 
 
