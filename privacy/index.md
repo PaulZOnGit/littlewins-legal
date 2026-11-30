@@ -1,3 +1,8 @@
+---
+redirect_from:
+  - /ios/
+  - /android/
+---
 # Privacy Policy for LittleWins
 
 Last updated: 30. Nov 2026
