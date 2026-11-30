@@ -1,0 +1,4 @@
+- [Privacy policy](privacy/)
+- [Impressum](impressum/)
+- [Terms](terms/)
+- [Archive](archive/)
