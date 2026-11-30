@@ -193,4 +193,4 @@ I update this policy when the App or the law changes, and the date at the top al
 
 Paul Züge, Helenenstr. 5D, 53225 Bonn, Germany, littlewinsapp@gmail.com
 
-Legal notice (Impressum): [URL of the Impressum page]
+Legal notice (Impressum): [Impressum](../impressum/) * [Support](../)
