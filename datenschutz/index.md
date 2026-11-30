@@ -190,4 +190,4 @@ Ich aktualisiere diese Datenschutzerklärung, wenn sich die App oder die Rechtsl
 
 Paul Züge, Helenenstr. 5D, 53225 Bonn, Deutschland, littlewinsapp@gmail.com
 
-Legal notice (Impressum): [Impressum](../impressum/) · [Support](../) · [Terms](terms/) · [Archive](archive/)
+Legal notice (Impressum): [Impressum](../impressum/) · [Support](../) · [Archive](archive/)
